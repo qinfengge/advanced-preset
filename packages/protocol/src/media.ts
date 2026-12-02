@@ -31,8 +31,8 @@ export type ImagePromptType = 'tags' | 'description' | 'instruction';
 export const IMAGE_PROMPT_TYPES: readonly ImagePromptType[] = ['tags', 'description', 'instruction'];
 /** Prompt type of a new connection of an API (NovelAI: tags; OpenAI, Gemini, OpenRouter: instruction). */
 export const defaultImagePromptType = (api: ImageApi): ImagePromptType => (api === 'novelai' ? 'tags' : 'instruction');
-export type SpeechApi = 'fish' | 'elevenlabs' | 'minimax' | 'gemini' | 'openai' | 'deepseek' | 'openrouter';
-export const SPEECH_APIS: readonly SpeechApi[] = ['fish', 'elevenlabs', 'minimax', 'gemini', 'openai', 'deepseek', 'openrouter'];
+export type SpeechApi = 'fish' | 'elevenlabs' | 'minimax' | 'gemini' | 'vertex' | 'openai' | 'deepseek' | 'openrouter';
+export const SPEECH_APIS: readonly SpeechApi[] = ['fish', 'elevenlabs', 'minimax', 'gemini', 'vertex', 'openai', 'deepseek', 'openrouter'];
 
 /** `image.*` condition variables. */
 export interface ImageVars {

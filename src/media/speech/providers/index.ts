@@ -5,11 +5,12 @@ import { deepseek } from './deepseek';
 import { elevenlabs } from './elevenlabs';
 import { fish } from './fish';
 import { gemini } from './gemini';
+import { vertex } from './vertex';
 import { minimax } from './minimax';
 import { openai } from './openai';
 import { openrouter } from './openrouter';
 
-const PROVIDERS: Partial<Record<SpeechApi, SpeechProvider>> = { fish, elevenlabs, minimax, gemini, openai, deepseek, openrouter };
+const PROVIDERS: Partial<Record<SpeechApi, SpeechProvider>> = { fish, elevenlabs, minimax, gemini, vertex, openai, deepseek, openrouter };
 
 export function speechProvider(api: SpeechApi): SpeechProvider | undefined {
   return PROVIDERS[api];

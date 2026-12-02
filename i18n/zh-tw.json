@@ -524,6 +524,7 @@
   "media.model": "模型",
   "media.api.openai": "OpenAI",
   "media.api.gemini": "Gemini",
+  "media.api.vertex": "Vertex AI",
   "media.api.novelai": "NovelAI",
   "media.api.fish": "Fish Audio",
   "media.api.elevenlabs": "ElevenLabs",
